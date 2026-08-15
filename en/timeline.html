@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline — Swarm Choreography Builder</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body lang="en">
+<div class="screen">
+
+  <a href="index.html" class="home-icon-link" aria-label="Return to home"><img src="../img/home.jpg" alt="Home"></a>
+
+  <h1 class="timeline-title">Timeline</h1>
+
+  <div class="timeline-layout">
+    <div class="preview-box" id="previewArea" data-empty-text="Pick a shape from the panel, then tap a timestamp below to place it.">
+      <div class="preview-empty">Pick a shape from the panel, then tap a timestamp below to place it.</div>
+    </div>
+    <div class="palette-panel" id="palette">
+      <!-- populated by JS -->
+    </div>
+  </div>
+  <div class="palette-empty-note" id="paletteEmptyNote" style="display:none;"
+       data-all-placed-text="All selected shapes have been placed on the timeline."
+       data-none-selected-text="No shapes selected yet — go back and choose your shapes first.">
+  </div>
+
+  <div class="timeline-track-wrap">
+    <div class="timeline-slots" id="timelineSlots">
+      <!-- populated by JS -->
+    </div>
+    <div class="timeline-line"></div>
+    <div class="timeline-labels">
+      <span>0:00</span><span>0:30</span><span>1:00</span><span>1:30</span><span>2:00</span>
+    </div>
+  </div>
+
+  <p class="timeline-instruction">Tap on the pattern, then tap the timestamp where you want to place it.</p>
+
+  <div class="btn-row-right">
+    <button class="btn-primary" id="playBtn" disabled>Play</button>
+  </div>
+
+</div>
+<script src="../js/app.js"></script>
+<script>
+  const shapeMeta = {
+    rocket: { label: "Rocket" },
+    heart: { label: "Heart" },
+    star: { label: "Star" },
+    flag: { label: "Flag" },
+    shapla: { label: "Water Lily" },
+    infinity: { label: "Infinity" },
+    tiger: { label: "Tiger" },
+    butterfly: { label: "Butterfly" }
+  };
+  initTimelinePage(shapeMeta);
+</script>
+</body>
+</html>

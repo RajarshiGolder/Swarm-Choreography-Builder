@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>আকৃতি বেছে নিন</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body lang="bn">
+<div class="screen">
+
+  <a href="index.html" class="home-icon-link" aria-label="হোমে ফিরে যান"><img src="../img/home.jpg" alt="Home"></a>
+
+  <h1 class="shapes-title">আকৃতি বেছে নিন</h1>
+
+  <div class="shapes-grid" id="shapesGrid">
+    <button class="shape-card" data-shape-id="rocket" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/rocket.jpg" alt="রকেট প্যাটার্ন"></div>
+      <div class="shape-label">১. রকেট</div>
+    </button>
+    <button class="shape-card" data-shape-id="heart" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/heart.jpg" alt="হৃদয় প্যাটার্ন"></div>
+      <div class="shape-label">২. হৃদয়</div>
+    </button>
+    <button class="shape-card" data-shape-id="star" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/star.jpg" alt="তারা প্যাটার্ন"></div>
+      <div class="shape-label">৩. তারা</div>
+    </button>
+    <button class="shape-card" data-shape-id="flag" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/flag.jpg" alt="পতাকা প্যাটার্ন"></div>
+      <div class="shape-label">৪. পতাকা</div>
+    </button>
+    <button class="shape-card" data-shape-id="shapla" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/shapla.jpg" alt="শাপলা প্যাটার্ন"></div>
+      <div class="shape-label">৫. শাপলা</div>
+    </button>
+    <button class="shape-card" data-shape-id="infinity" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/infinity.jpg" alt="অসীম প্যাটার্ন"></div>
+      <div class="shape-label">৬. অসীম</div>
+    </button>
+    <button class="shape-card" data-shape-id="tiger" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/tiger.jpg" alt="বাঘ প্যাটার্ন"></div>
+      <div class="shape-label">৭. বাঘ</div>
+    </button>
+    <button class="shape-card" data-shape-id="butterfly" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/butterfly.jpg" alt="প্রজাপতি প্যাটার্ন"></div>
+      <div class="shape-label">৮. প্রজাপতি</div>
+    </button>
+  </div>
+
+  <div class="selection-hint" id="selectionHint" data-template="{max}টির মধ্যে {n}টি আকৃতি নির্বাচিত"></div>
+
+  <div class="btn-row-right">
+    <button class="btn-primary" id="nextBtn" disabled>পরবর্তী</button>
+  </div>
+
+</div>
+<script src="../js/app.js"></script>
+<script>initShapesPage();</script>
+</body>
+</html>

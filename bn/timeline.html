@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>টাইমলাইন</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body lang="bn">
+<div class="screen">
+
+  <a href="index.html" class="home-icon-link" aria-label="হোমে ফিরে যান"><img src="../img/home.jpg" alt="Home"></a>
+
+  <h1 class="timeline-title">টাইমলাইন</h1>
+
+  <div class="timeline-layout">
+    <div class="preview-box" id="previewArea" data-empty-text="প্যানেল থেকে একটি আকৃতি বেছে নিন, তারপর নিচের টাইমস্ট্যাম্পে ট্যাপ করে বসান।">
+      <div class="preview-empty">প্যানেল থেকে একটি আকৃতি বেছে নিন, তারপর নিচের টাইমস্ট্যাম্পে ট্যাপ করে বসান।</div>
+    </div>
+    <div class="palette-panel" id="palette">
+      <!-- populated by JS -->
+    </div>
+  </div>
+  <div class="palette-empty-note" id="paletteEmptyNote" style="display:none;"
+       data-all-placed-text="নির্বাচিত সব আকৃতি টাইমলাইনে বসানো হয়ে গেছে।"
+       data-none-selected-text="এখনো কোনো আকৃতি নির্বাচন করা হয়নি — আগে আকৃতি বেছে নিন।">
+  </div>
+
+  <div class="timeline-track-wrap">
+    <div class="timeline-slots" id="timelineSlots">
+      <!-- populated by JS -->
+    </div>
+    <div class="timeline-line"></div>
+    <div class="timeline-labels">
+      <span>0:00</span><span>0:30</span><span>1:00</span><span>1:30</span><span>2:00</span>
+    </div>
+  </div>
+
+  <p class="timeline-instruction">প্যাটার্নে ট্যাপ করুন, তারপর যে সময়ে বসাতে চান সেই টাইমস্ট্যাম্পে ট্যাপ করুন।</p>
+
+  <div class="btn-row-right">
+    <button class="btn-primary" id="playBtn" disabled>চালু করুন</button>
+  </div>
+
+</div>
+<script src="../js/app.js"></script>
+<script>
+  const shapeMeta = {
+    rocket: { label: "রকেট" },
+    heart: { label: "হৃদয়" },
+    star: { label: "তারা" },
+    flag: { label: "পতাকা" },
+    shapla: { label: "শাপলা" },
+    infinity: { label: "অসীম" },
+    tiger: { label: "বাঘ" },
+    butterfly: { label: "প্রজাপতি" }
+  };
+  initTimelinePage(shapeMeta);
+</script>
+</body>
+</html>

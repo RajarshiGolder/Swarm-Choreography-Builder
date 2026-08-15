@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choose Your Shapes — Swarm Choreography Builder</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body lang="en">
+<div class="screen">
+
+  <a href="index.html" class="home-icon-link" aria-label="Return to home"><img src="../img/home.jpg" alt="Home"></a>
+
+  <h1 class="shapes-title">Choose Your Shapes</h1>
+
+  <div class="shapes-grid" id="shapesGrid">
+    <button class="shape-card" data-shape-id="rocket" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/rocket.jpg" alt="Rocket pattern"></div>
+      <div class="shape-label">1. Rocket</div>
+    </button>
+    <button class="shape-card" data-shape-id="heart" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/heart.jpg" alt="Heart pattern"></div>
+      <div class="shape-label">2. Heart</div>
+    </button>
+    <button class="shape-card" data-shape-id="star" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/star.jpg" alt="Star pattern"></div>
+      <div class="shape-label">3. Star</div>
+    </button>
+    <button class="shape-card" data-shape-id="flag" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/flag.jpg" alt="Flag pattern"></div>
+      <div class="shape-label">4. Flag</div>
+    </button>
+    <button class="shape-card" data-shape-id="shapla" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/shapla.jpg" alt="Water Lily pattern"></div>
+      <div class="shape-label">5. Water Lily</div>
+    </button>
+    <button class="shape-card" data-shape-id="infinity" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/infinity.jpg" alt="Infinity pattern"></div>
+      <div class="shape-label">6. Infinity</div>
+    </button>
+    <button class="shape-card" data-shape-id="tiger" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/tiger.jpg" alt="Tiger pattern"></div>
+      <div class="shape-label">7. Tiger</div>
+    </button>
+    <button class="shape-card" data-shape-id="butterfly" aria-pressed="false">
+      <div class="shape-thumb"><img src="../img/butterfly.jpg" alt="Butterfly pattern"></div>
+      <div class="shape-label">8. Butterfly</div>
+    </button>
+  </div>
+
+  <div class="selection-hint" id="selectionHint" data-template="{n} of {max} shapes selected"></div>
+
+  <div class="btn-row-right">
+    <button class="btn-primary" id="nextBtn" disabled>Next</button>
+  </div>
+
+</div>
+<script src="../js/app.js"></script>
+<script>
+  initShapesPage();
+</script>
+</body>
+</html>
